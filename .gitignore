@@ -1,0 +1,7 @@
+config/nara.properties
+logs/
+*.log
+out/
+*.class
+.DS_Store
+Thumbs.db
